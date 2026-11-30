@@ -82,7 +82,7 @@ export default function Home() {
 
       <section className="cta-section wrap" id="pricing"><div className="cta-card"><div className="cta-glow"/><div className="cta-content"><div className="eyebrow light-eyebrow">MAKE YOUR NEXT IDEA A WORKFLOW</div><h2>Less busywork.<br/>More building.</h2><p>Have a workflow in mind? AIdgent is getting ready to help you bring it to life.</p><a className="btn btn-white" href="#contact">Get in touch <ArrowRight size={16}/></a></div><div className="cta-decoration"><div className="cta-orbit"/><div className="cta-logo">A</div></div></div></section>
 
-      <footer className="footer wrap" id="contact"><a className="logo" href="#"><span className="logo-symbol">A</span><span>AIdgent</span></a><span>Build workflows from the way you think.</span><div><a href="mailto:suryasnkiran@gmail.com">Contact</a><span>© 2026 AIdgent</span></div></footer>
+      <footer className="footer wrap" id="contact"><a className="logo" href="#"><span className="logo-symbol">A</span><span>AIdgent</span></a><span>Build workflows from the way you think.</span><div><a href="mailto:suryasnkiran@gmail.com">suryasnkiran@gmail.com</a><span>© 2026 AIdgent</span></div></footer>
     </main>
   );
 }
